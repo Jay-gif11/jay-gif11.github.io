@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.author-info a {
+    text-decoration: none;
+    color: #4E80EE;
+}
+.faq-main-container{
+    background-color: #FFFFFF;
+    margin: 1.5rem auto;
+    
+}
+.main-container{
+    text-align: center;
+    margin-bottom: 2.25rem;
+}
+.main-container > h1{
+    font-size: 2.20rem;
+    font-weight: 600;
+}
+.faq-header{
+    margin: 1rem auto;
+}
+.faq-main-container-1{
+    background-color: #F8FAFC;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.heading-section{
+    margin: 0% 1rem;
+}
+.heading-section > h1{
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+.second-heading{
+    margin: 0.9rem 0;
+}
+.faq-steps-list{
+    padding: 0.5rem 1.5rem;
+}
+.faq-steps-list > li{
+    padding: 0.5rem 0%;
+}
+.faq-steps-list > li > a{
+    text-decoration: none;
+    color: #4E80EE;
+}
+.faq-text{
+    padding: 0.7rem 0%;
+    padding-bottom: 2.2rem;
+}
+.faq-text > a{
+    text-decoration: none;
+    color: #4E80EE;
+}
+.heading-section-1{
+    margin: 0% 1rem;
+}
+.heading-section-1 > h1{
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+.third-heading{
+    margin: 0.9rem 0;
+}
+.ret-steps-list{
+    padding: 0.5rem 1.5rem;
+}
+.ret-steps-list > li{
+    padding: 0.5rem 0%;
+    font-weight: 600;
+}
+.ret-text{
+    padding: 0.7rem 0%;
+    padding-bottom: 1rem;
+}
+.ret-text > a{
+    text-decoration: none;
+    color: #4E80EE;
+}
+.ret-steps-list > li > span{
+    font-weight: normal;
+}
